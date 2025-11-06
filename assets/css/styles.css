@@ -94,6 +94,7 @@ img { max-width: 100%; display: block; }
 .stats span { color: var(--muted); font-size: 13px; }
 
 .case { min-height: 140px; display: flex; flex-direction: column; justify-content: center; }
+.case img { width: 100%; height: 140px; object-fit: contain; margin-bottom: 8px; }
 
 .list { margin: 0; padding-left: 18px; }
 .list.small { font-size: 14px; }
@@ -108,8 +109,24 @@ img { max-width: 100%; display: block; }
   background: color-mix(in oklab, var(--card), transparent 6%);
   color: var(--text);
 }
+.form select {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--card), transparent 6%);
+  color: var(--text);
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath fill='%23a6abb5' d='M5.5 7.5l4.5 5 4.5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+.form select:focus, .form input:focus, .form textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand), transparent 80%); }
 .form input::placeholder, .form textarea::placeholder { color: color-mix(in oklab, var(--muted), transparent 15%); }
 .form-note { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+.notice { margin: 12px 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: color-mix(in oklab, var(--brand), transparent 88%); color: var(--text); }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 14px; border-radius: 12px; text-decoration: none; border: 1px solid var(--border); cursor: pointer; transition: transform .05s ease; }
@@ -120,6 +137,11 @@ img { max-width: 100%; display: block; }
 
 /* Contact */
 .contact .grid-2 { align-items: stretch; }
+.wechat-qr { margin-top: 12px; }
+.wechat-qr img { width: 160px; height: 160px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+.map-embed { margin-top: 16px; }
+.map-embed iframe { width: 100%; height: 260px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.map-actions { margin-top: 10px; display: inline-flex; gap: 10px; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); background: var(--bg); }
